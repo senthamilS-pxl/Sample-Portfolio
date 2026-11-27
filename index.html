@@ -1,0 +1,657 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10110f">
+
+    <title>Senthamil — Product & UX Designer</title>
+    <meta name="description" content="Portfolio of Senthamil, a UI/UX and Product Designer creating thoughtful digital experiences.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Cursor follower -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="#home" class="logo">
+            <span class="logo-symbol">S.</span>
+            <span class="logo-name">SENTHAMIL<span class="logo-dot">.</span></span>
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#work">Work <span>01</span></a>
+            <a href="#about">About <span>02</span></a>
+            <a href="#process">Process <span>03</span></a>
+            <a href="#contact">Contact <span>04</span></a>
+        </nav>
+
+        <div class="nav-actions">
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle color theme">
+                ☼
+            </button>
+
+            <a href="#contact" class="nav-cta">
+                Let's talk <span>↗</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+
+    <!-- Hero -->
+    <main>
+
+    <section class="hero section-padding" id="home">
+
+        <div class="hero-topline">
+            <span><span class="status-dot"></span> MA COMMUNICATION DESIGN · UI/UX</span>
+            <span>BASED IN INDIA <span class="india-dot">✳</span></span>
+        </div>
+
+        <div class="hero-content">
+
+            <div class="hero-intro">
+                <span class="eyebrow">HELLO, I'M SENTHAMIL S.</span>
+
+                <h1>
+                    I DESIGN<br>
+                    <span class="heading-outline">DIGITAL</span>
+                    EXPERIENCES<span class="lime-dot">.</span>
+                </h1>
+
+                <div class="hero-bottom">
+                    <p class="hero-description">
+                        I turn complex problems into meaningful,
+                        intuitive and human-centered digital experiences.
+                    </p>
+
+                    <a href="#work" class="explore-link">
+                        EXPLORE MY WORK
+                        <span class="circle-arrow">↓</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-side">
+                <div class="hero-orbit">
+                    <div class="orbit orbit-one"></div>
+                    <div class="orbit orbit-two"></div>
+                    <div class="orbit orbit-three"></div>
+
+                    <div class="orbit-center">
+                        <span>S</span>
+                        <small>DESIGN<br>WITH INTENT</small>
+                    </div>
+
+                    <span class="orbit-label orbit-label-one">UX</span>
+                    <span class="orbit-label orbit-label-two">UI</span>
+                    <span class="orbit-label orbit-label-three">IDEAS</span>
+                </div>
+
+                <div class="hero-side-note">
+                    <span class="note-number">001 / 004</span>
+                    <p>Curiosity drives the process.<br>People define the purpose.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="hero-footer">
+            <span>SCROLL TO EXPLORE</span>
+            <div class="scroll-line"></div>
+            <span>SELECTED WORKS — 2024 / 2026</span>
+        </div>
+
+    </section>
+
+
+    <!-- Marquee -->
+    <section class="marquee-section">
+        <div class="marquee-track">
+            <div class="marquee-content">
+                DESIGN WITH PURPOSE ✳ THINK BEYOND SCREENS ✳
+                SOLVE REAL PROBLEMS ✳ DESIGN WITH PURPOSE ✳
+                THINK BEYOND SCREENS ✳
+            </div>
+            <div class="marquee-content" aria-hidden="true">
+                DESIGN WITH PURPOSE ✳ THINK BEYOND SCREENS ✳
+                SOLVE REAL PROBLEMS ✳ DESIGN WITH PURPOSE ✳
+                THINK BEYOND SCREENS ✳
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Selected Work -->
+    <section class="work-section section-padding" id="work">
+
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">01 — SELECTED WORK</span>
+                <h2>THINGS I'VE<br>PUT <span>THOUGHT INTO.</span></h2>
+            </div>
+
+            <p class="section-intro">
+                A collection of experiments, concepts and
+                digital experiences driven by curiosity and
+                problem-solving.
+            </p>
+        </div>
+
+        <!-- Project filters -->
+        <div class="project-filters">
+            <button class="filter-btn active" data-filter="all">All projects <span>04</span></button>
+            <button class="filter-btn" data-filter="product">Product design</button>
+            <button class="filter-btn" data-filter="research">Research & UX</button>
+            <button class="filter-btn" data-filter="concept">Concept design</button>
+        </div>
+
+
+        <!-- Projects -->
+        <div class="projects-grid">
+
+            <!-- Project 01 -->
+            <article class="project-card project-large reveal" data-category="product research">
+
+                <button class="project-open" data-project="trackeazee" aria-label="Explore TrackEazee case study">
+
+                    <div class="project-visual visual-track">
+
+                        <div class="track-map-grid"></div>
+
+                        <div class="map-road road-one"></div>
+                        <div class="map-road road-two"></div>
+                        <div class="map-road road-three"></div>
+
+                        <div class="track-map-label">LIVE TRACKING</div>
+
+                        <div class="map-route">
+                            <svg viewBox="0 0 400 240" aria-hidden="true">
+                                <path d="M25 190 C90 180 100 95 190 115 S290 40 370 45"
+                                      fill="none" stroke="#c9ff62" stroke-width="5"
+                                      stroke-linecap="round" stroke-dasharray="8 8"/>
+                                <circle cx="25" cy="190" r="8" fill="#c9ff62"/>
+                                <circle cx="370" cy="45" r="8" fill="#c9ff62"/>
+                            </svg>
+                        </div>
+
+                        <div class="gate-card">
+                            <div class="gate-indicator"></div>
+                            <div>
+                                <small>RAILWAY CROSSING</small>
+                                <strong>Gate Closed</strong>
+                            </div>
+                            <span>LIVE</span>
+                        </div>
+
+                        <div class="track-bottom-card">
+                            <span>YOUR JOURNEY</span>
+                            <strong>Stay ahead of the wait.</strong>
+                        </div>
+
+                    </div>
+
+                    <div class="project-info">
+                        <div>
+                            <span class="project-index">01 / PRODUCT DESIGN</span>
+                            <h3>TrackEazee<span>↗</span></h3>
+                            <p>Making railway level-crossing delays more predictable.</p>
+                        </div>
+
+                        <div class="project-tags">
+                            <span>UX Research</span>
+                            <span>Product Design</span>
+                        </div>
+                    </div>
+
+                </button>
+            </article>
+
+
+            <!-- Project 02 -->
+            <article class="project-card reveal" data-category="product">
+
+                <button class="project-open" data-project="resusculpt" aria-label="Explore ResuSculpt case study">
+
+                    <div class="project-visual visual-resume">
+
+                        <div class="resume-window">
+                            <div class="resume-topbar">
+                                <span></span><span></span><span></span>
+                            </div>
+
+                            <div class="resume-content">
+                                <div class="resume-profile">
+                                    <div class="resume-avatar">JD</div>
+                                    <div>
+                                        <div class="resume-line long"></div>
+                                        <div class="resume-line short"></div>
+                                    </div>
+                                </div>
+
+                                <div class="resume-score">
+                                    <div class="score-circle">
+                                        <strong>86</strong>
+                                        <small>SCORE</small>
+                                    </div>
+                                    <span>Resume strength</span>
+                                </div>
+
+                                <div class="resume-line long"></div>
+                                <div class="resume-line medium"></div>
+                                <div class="resume-line short"></div>
+
+                                <div class="resume-heading">EXPERIENCE</div>
+                                <div class="resume-line long"></div>
+                                <div class="resume-line medium"></div>
+                                <div class="resume-line long"></div>
+                                <div class="resume-line short"></div>
+
+                                <div class="resume-heading">EDUCATION</div>
+                                <div class="resume-line medium"></div>
+                                <div class="resume-line short"></div>
+                            </div>
+                        </div>
+
+                        <div class="resume-floating">
+                            <span>✳</span>
+                            AI SUGGESTIONS
+                            <strong>Make it stronger.</strong>
+                        </div>
+
+                    </div>
+
+                    <div class="project-info">
+                        <div>
+                            <span class="project-index">02 / PRODUCT DESIGN</span>
+                            <h3>ResuSculpt<span>↗</span></h3>
+                            <p>A smarter and more thoughtful resume-building experience.</p>
+                        </div>
+
+                        <div class="project-tags">
+                            <span>UI/UX</span>
+                            <span>AI Concept</span>
+                        </div>
+                    </div>
+
+                </button>
+            </article>
+
+
+            <!-- Project 03 -->
+            <article class="project-card reveal" data-category="concept research">
+
+                <button class="project-open" data-project="handover" aria-label="Explore The Graceful Handover case study">
+
+                    <div class="project-visual visual-handover">
+
+                        <div class="privacy-label">PERSONAL SPACE, SHARED DEVICE.</div>
+
+                        <div class="phone-frame">
+                            <div class="phone-camera"></div>
+
+                            <div class="phone-screen">
+                                <div class="phone-time">9:41</div>
+                                <div class="phone-greeting">Who's using<br>the phone?</div>
+
+                                <div class="user-profile">
+                                    <div class="user-avatar">S</div>
+                                    <div>
+                                        <strong>Senthamil</strong>
+                                        <small>Personal space</small>
+                                    </div>
+                                    <span>✓</span>
+                                </div>
+
+                                <div class="user-profile secondary-user">
+                                    <div class="user-avatar">F</div>
+                                    <div>
+                                        <strong>Family member</strong>
+                                        <small>Guest access</small>
+                                    </div>
+                                    <span>→</span>
+                                </div>
+
+                                <div class="privacy-footer">YOUR PHONE. YOUR CHOICE.</div>
+                            </div>
+                        </div>
+
+                        <div class="privacy-orbit orbit-a"></div>
+                        <div class="privacy-orbit orbit-b"></div>
+
+                    </div>
+
+                    <div class="project-info">
+                        <div>
+                            <span class="project-index">03 / THESIS PROJECT</span>
+                            <h3>The Graceful Handover<span>↗</span></h3>
+                            <p>Reimagining privacy when personal phones are shared within families.</p>
+                        </div>
+
+                        <div class="project-tags">
+                            <span>HCI</span>
+                            <span>UX Research</span>
+                        </div>
+                    </div>
+
+                </button>
+            </article>
+
+
+            <!-- Project 04 -->
+            <article class="project-card reveal" data-category="research concept">
+
+                <button class="project-open" data-project="audits" aria-label="Explore UX audit explorations">
+
+                    <div class="project-visual visual-audit">
+
+                        <div class="audit-window">
+
+                            <div class="audit-header">
+                                <span>EXPERIENCE / ANALYSIS</span>
+                                <span>04.26</span>
+                            </div>
+
+                            <div class="audit-title">
+                                <span>THE DETAILS<br>MATTER.</span>
+                                <div class="audit-star">✳</div>
+                            </div>
+
+                            <div class="audit-chart">
+                                <div class="chart-bar bar-one"></div>
+                                <div class="chart-bar bar-two"></div>
+                                <div class="chart-bar bar-three"></div>
+                                <div class="chart-bar bar-four"></div>
+                                <div class="chart-bar bar-five"></div>
+                                <div class="chart-bar bar-six"></div>
+                            </div>
+
+                            <div class="audit-footer">
+                                OBSERVE <span>→</span> ANALYSE <span>→</span> IMPROVE
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="project-info">
+                        <div>
+                            <span class="project-index">04 / UX EXPLORATION</span>
+                            <h3>UX Audit Lab<span>↗</span></h3>
+                            <p>Exploring usability, design consistency and everyday digital experiences.</p>
+                        </div>
+
+                        <div class="project-tags">
+                            <span>Heuristic Evaluation</span>
+                            <span>UX Audit</span>
+                        </div>
+                    </div>
+
+                </button>
+            </article>
+
+        </div>
+
+        <div class="work-footer">
+            <span>MORE EXPERIMENTS. MORE QUESTIONS. MORE LEARNING.</span>
+            <span>✳</span>
+        </div>
+
+    </section>
+
+
+    <!-- About -->
+    <section class="about-section section-padding" id="about">
+
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">02 — A LITTLE ABOUT ME</span>
+                <h2>DESIGNER BY<br><span>CURIOSITY.</span></h2>
+            </div>
+        </div>
+
+        <div class="about-grid">
+
+            <div class="about-statement">
+                <span class="about-quote">“</span>
+                <h3>
+                    Good design isn't just about how
+                    something looks. It's about how
+                    effortlessly it makes someone feel.
+                </h3>
+            </div>
+
+            <div class="about-description">
+                <p>
+                    I'm Senthamil, a UI/UX designer with a background in
+                    Computer Technology and Communication Design.
+                </p>
+
+                <p>
+                    I enjoy exploring the intersection of people,
+                    technology and everyday problems. My approach
+                    combines research, design thinking and visual
+                    storytelling to create experiences that feel
+                    intuitive and purposeful.
+                </p>
+
+                <p>
+                    I believe in asking better questions before
+                    jumping into design solutions.
+                </p>
+
+                <a href="./assets/resume.pdf" class="text-link" target="_blank" rel="noopener">
+                    VIEW MY RESUME <span>↗</span>
+                </a>
+            </div>
+
+        </div>
+
+
+        <!-- Skills -->
+        <div class="skills-section">
+
+            <div class="skills-heading">
+                <span class="eyebrow">MY DESIGN TOOLKIT</span>
+                <span class="skills-caption">TOOLS & CAPABILITIES</span>
+            </div>
+
+            <div class="skills-grid">
+
+                <div class="skill-column">
+                    <span class="skill-number">01</span>
+                    <h3>Design</h3>
+                    <p>UI Design</p>
+                    <p>UX Design</p>
+                    <p>Wireframing</p>
+                    <p>Prototyping</p>
+                    <p>Interaction Design</p>
+                </div>
+
+                <div class="skill-column">
+                    <span class="skill-number">02</span>
+                    <h3>Research</h3>
+                    <p>User Interviews</p>
+                    <p>Surveys</p>
+                    <p>Personas</p>
+                    <p>Journey Mapping</p>
+                    <p>Usability Testing</p>
+                </div>
+
+                <div class="skill-column">
+                    <span class="skill-number">03</span>
+                    <h3>Tools</h3>
+                    <p>Figma</p>
+                    <p>FigJam</p>
+                    <p>Adobe XD</p>
+                    <p>Framer</p>
+                    <p>Adobe Creative Suite</p>
+                </div>
+
+                <div class="skill-column">
+                    <span class="skill-number">04</span>
+                    <h3>Thinking</h3>
+                    <p>Design Thinking</p>
+                    <p>Problem Solving</p>
+                    <p>Accessibility</p>
+                    <p>Visual Storytelling</p>
+                    <p>Product Thinking</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Process -->
+    <section class="process-section section-padding" id="process">
+
+        <div class="section-heading">
+            <div>
+                <span class="eyebrow">03 — HOW I APPROACH DESIGN</span>
+                <h2>THOUGHT BEFORE<br><span>PIXELS.</span></h2>
+            </div>
+
+            <p class="section-intro">
+                A flexible design process that starts with
+                understanding people and ends with
+                learning from real interactions.
+            </p>
+        </div>
+
+
+        <div class="process-list">
+
+            <div class="process-item">
+                <span class="process-number">01</span>
+                <div class="process-title">
+                    <h3>Discover</h3>
+                    <p>Understand people, context and the actual problem.</p>
+                </div>
+                <span class="process-symbol">↘</span>
+            </div>
+
+            <div class="process-item">
+                <span class="process-number">02</span>
+                <div class="process-title">
+                    <h3>Define</h3>
+                    <p>Find meaningful opportunities and frame the right problem.</p>
+                </div>
+                <span class="process-symbol">↗</span>
+            </div>
+
+            <div class="process-item">
+                <span class="process-number">03</span>
+                <div class="process-title">
+                    <h3>Design</h3>
+                    <p>Transform insights into flows, wireframes and interfaces.</p>
+                </div>
+                <span class="process-symbol">↘</span>
+            </div>
+
+            <div class="process-item">
+                <span class="process-number">04</span>
+                <div class="process-title">
+                    <h3>Validate</h3>
+                    <p>Test assumptions, learn from feedback and refine.</p>
+                </div>
+                <span class="process-symbol">↗</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact -->
+    <section class="contact-section section-padding" id="contact">
+
+        <div class="contact-topline">
+            <span class="eyebrow">04 — HAVE A GOOD ONE IN MIND?</span>
+            <span>LET'S CONNECT ✳</span>
+        </div>
+
+        <h2>
+            LET'S MAKE<br>
+            SOMETHING<br>
+            <span>MEANINGFUL.</span>
+        </h2>
+
+        <a href="mailto:Senthamil1915@gmail.com" class="contact-button" id="contactButton">
+            GET IN TOUCH <span>↗</span>
+        </a>
+
+        <div class="contact-bottom">
+
+            <div>
+                <span class="footer-label">EMAIL</span>
+                <button class="email-copy" id="copyEmail" data-email="Senthamil1915@gmail.com">
+                    Senthamil1915@gmail.com <span>⧉</span>
+                </button>
+            </div>
+
+            <div>
+                <span class="footer-label">SOCIALS</span>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/senthamil-s-039283247/" target="_blank" rel="noopener">LinkedIn ↗</a>
+                    <a href="https://www.behance.net/senthamil" target="_blank" rel="noopener">Behance ↗</a>
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram ↗</a>
+                </div>
+            </div>
+
+            <div class="footer-note">
+                <span>DESIGNED WITH CURIOSITY.</span>
+                <span>© <span id="currentYear"></span> SENTHAMIL</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    </main>
+
+
+    <!-- Project Case Study Dialog -->
+    <dialog class="project-dialog" id="projectDialog">
+
+        <div class="dialog-header">
+            <span class="eyebrow">PROJECT / CASE STUDY</span>
+            <button class="dialog-close" id="dialogClose" aria-label="Close project details">✕</button>
+        </div>
+
+        <div class="dialog-content" id="dialogContent"></div>
+
+        <div class="dialog-footer">
+            <span>THANK YOU FOR EXPLORING.</span>
+            <button id="dialogFooterClose">CLOSE WINDOW ↗</button>
+        </div>
+
+    </dialog>
+
+
+    <!-- Toast notification -->
+    <div class="toast" id="toast" role="status" aria-live="polite">
+        Email copied!
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
